@@ -15,13 +15,18 @@ const filtered = computed(() => {
     const match = post.title.match(/^\s*(\d+)/)
     return match ? Number(match[1]) : null
   }
+  const isPinned = post => post.title === 'MCNP Visual Editor 使用指南'
 
-  // Numbered lessons should read in study order, even when published together.
-  if (matchingPosts.length > 1 && matchingPosts.every(post => sequenceNumber(post) !== null)) {
-    return [...matchingPosts].sort((a, b) => sequenceNumber(a) - sequenceNumber(b))
-  }
-
-  return matchingPosts
+  // Pin the Visual Editor guide, then keep numbered lessons in study order.
+  return [...matchingPosts].sort((a, b) => {
+    if (isPinned(a) !== isPinned(b)) return isPinned(a) ? -1 : 1
+    const aNumber = sequenceNumber(a)
+    const bNumber = sequenceNumber(b)
+    if (aNumber !== null && bNumber !== null) return aNumber - bNumber
+    if (aNumber !== null) return -1
+    if (bNumber !== null) return 1
+    return b.date.localeCompare(a.date)
+  })
 })
 </script>
 
