@@ -2,6 +2,7 @@
 import { data as posts } from '../posts.data'
 import { withBase } from 'vitepress'
 const categories = [
+  { name: 'Geant4学习', description: '从官方示例出发，逐步学习 Geant4 的建模、粒子输运、计分与数据分析。', link: '/categories/geant4.html' },
   { name: 'MCNP学习', description: '持续整理 MCNP 的基础知识、建模方法与学习记录。', link: '/categories/mcnp.html' },
   { name: '运动解剖学', description: '记录运动相关的人体结构、肌肉功能与动作分析。', link: '/categories/sports-anatomy.html' },
   { name: '其他', description: '收纳已有文章，以及 MCNP 之外的学习与建站记录。', link: '/categories/other.html' }

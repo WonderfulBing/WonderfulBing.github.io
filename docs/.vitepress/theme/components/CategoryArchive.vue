@@ -6,7 +6,9 @@ import { data as posts } from '../posts.data'
 const props = defineProps({
   category: { type: String, required: true },
   title: { type: String, required: true },
-  description: { type: String, required: true }
+  description: { type: String, required: true },
+  resourceLink: { type: String, default: '' },
+  resourceLabel: { type: String, default: '' }
 })
 
 const filtered = computed(() => {
@@ -35,6 +37,7 @@ const filtered = computed(() => {
     <p class="eyebrow">TOPIC / {{ category }}</p>
     <h1>{{ title }}</h1>
     <p class="archive-description">{{ description }}</p>
+    <a v-if="resourceLink" class="quiet-link" :href="withBase(resourceLink)" target="_blank" rel="noopener">{{ resourceLabel }} <span>↗</span></a>
     <p class="results-label">共 {{ filtered.length }} 篇文章</p>
     <a v-for="post in filtered" :key="post.url" class="journal-row" :href="withBase(post.url)">
       <time class="archive-date">{{ post.date }}</time>
