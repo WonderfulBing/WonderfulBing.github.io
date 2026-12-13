@@ -1,0 +1,2 @@
+# Preserve exact bytes of reproducibility data and source downloads.
+docs/public/research/gamma-field/** -text
