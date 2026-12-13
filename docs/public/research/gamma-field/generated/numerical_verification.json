@@ -1,0 +1,13 @@
+{
+  "transport_rerun": false,
+  "all_three_distances": true,
+  "max_relative_center_mean_difference": 0.0,
+  "max_position_difference_percentage_points": 0.0,
+  "areas_cm2": [
+    293,
+    1225,
+    2800
+  ],
+  "comparison": "full-precision archived CSV; common mesh and original quadrature",
+  "covariance_or_uncertainty_validation": false
+}

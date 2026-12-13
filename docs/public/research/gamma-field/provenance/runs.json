@@ -1,0 +1,83 @@
+[
+  {
+    "distance_m": 1,
+    "history_count": 1000000000,
+    "random_card": "rand gen=2 seed=3292524889133635749 stride=152917",
+    "runtime_banner": "Thread Name & Version = MCNP5_RSICC, 1.14",
+    "version": "MCNP5, ld=05052003",
+    "cross_section_file": "mcplib04",
+    "library_description": "ENDF/B-VI Release 8 Photoatomic Data (out.o print table 100)",
+    "libraries": [
+      "1000.04p",
+      "11000.04p",
+      "12000.04p",
+      "13000.04p",
+      "14000.04p",
+      "18000.04p",
+      "20000.04p",
+      "26000.04p",
+      "28000.04p",
+      "29000.04p",
+      "6000.04p",
+      "7000.04p",
+      "74000.04p",
+      "8000.04p",
+      "82000.04p"
+    ],
+    "original_xsdir_sha256": "cae7c5942fc36e3e19c5cf832b91da477b57b4448150a2496d59142cb0b0d702"
+  },
+  {
+    "distance_m": 2,
+    "history_count": 1000000000,
+    "random_card": "rand gen=2 seed=3609567423478326227 stride=152917",
+    "runtime_banner": "Thread Name & Version = MCNP5_RSICC, 1.14",
+    "version": "MCNP5, ld=05052003",
+    "cross_section_file": "mcplib04",
+    "library_description": "ENDF/B-VI Release 8 Photoatomic Data (out.o print table 100)",
+    "libraries": [
+      "1000.04p",
+      "11000.04p",
+      "12000.04p",
+      "13000.04p",
+      "14000.04p",
+      "18000.04p",
+      "20000.04p",
+      "26000.04p",
+      "28000.04p",
+      "29000.04p",
+      "6000.04p",
+      "7000.04p",
+      "74000.04p",
+      "8000.04p",
+      "82000.04p"
+    ],
+    "original_xsdir_sha256": "cae7c5942fc36e3e19c5cf832b91da477b57b4448150a2496d59142cb0b0d702"
+  },
+  {
+    "distance_m": 3,
+    "history_count": 1000000000,
+    "random_card": "rand gen=2 seed=1515474548327594595 stride=152917",
+    "runtime_banner": "Thread Name & Version = MCNP5_RSICC, 1.14",
+    "version": "MCNP5, ld=05052003",
+    "cross_section_file": "mcplib04",
+    "library_description": "ENDF/B-VI Release 8 Photoatomic Data (out.o print table 100)",
+    "libraries": [
+      "1000.04p",
+      "11000.04p",
+      "12000.04p",
+      "13000.04p",
+      "14000.04p",
+      "18000.04p",
+      "20000.04p",
+      "26000.04p",
+      "28000.04p",
+      "29000.04p",
+      "6000.04p",
+      "7000.04p",
+      "74000.04p",
+      "8000.04p",
+      "82000.04p"
+    ],
+    "original_xsdir_sha256": "cae7c5942fc36e3e19c5cf832b91da477b57b4448150a2496d59142cb0b0d702"
+  }
+]

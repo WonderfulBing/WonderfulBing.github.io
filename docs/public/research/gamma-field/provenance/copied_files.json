@@ -1,0 +1,212 @@
+[
+  {
+    "path": "inputs/1m/input.i",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_1m_Cube5_Centered1cm_GEN2_N1e9_20261116\\input.i",
+    "kind": "final MC input",
+    "sha256": "0ea11dd7388571519f55a3e75a4d82d29c46c7ea6054a242d6b69d6cad9c79d4",
+    "bytes": 7873
+  },
+  {
+    "path": "raw/1m/mesh.txt",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_1m_Cube5_Centered1cm_GEN2_N1e9_20261116\\mesh.txt",
+    "kind": "original transport output",
+    "sha256": "4f63ad71f33ee170083a60b84ec95acf7605a53d0311f8796553a72101c7a9c2",
+    "bytes": 14189468
+  },
+  {
+    "path": "raw/1m/out.o",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_1m_Cube5_Centered1cm_GEN2_N1e9_20261116\\out.o",
+    "kind": "original transport output",
+    "sha256": "4d930ef482da593c84580e121737191351b09ad38c006a7e2c3a50fc42ec4f4f",
+    "bytes": 405660
+  },
+  {
+    "path": "inputs/2m/input.i",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_2m_Cube5_Centered1cm_GEN2_N1e9_20261116\\input.i",
+    "kind": "final MC input",
+    "sha256": "5f11f6b98d4f14e9fa36b6685b2e4b700a21c38c4f0b276d543f22c24e5974a4",
+    "bytes": 7865
+  },
+  {
+    "path": "raw/2m/mesh.txt",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_2m_Cube5_Centered1cm_GEN2_N1e9_20261116\\mesh.txt",
+    "kind": "original transport output",
+    "sha256": "53b0b72782ce9381cac74674602027a87c2754c6b6ddc48065430828144a2101",
+    "bytes": 14189468
+  },
+  {
+    "path": "raw/2m/out.o",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_2m_Cube5_Centered1cm_GEN2_N1e9_20261116\\out.o",
+    "kind": "original transport output",
+    "sha256": "9a417653a1a5fb6389f0d9cd065cf1f09022a16c9d5b9b5a0acf8082a769606a",
+    "bytes": 410580
+  },
+  {
+    "path": "inputs/3m/input.i",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_3m_Cube5_Centered1cm_GEN2_N1e9_20261116\\input.i",
+    "kind": "final MC input",
+    "sha256": "e2d6db28c87bd9e1c4c5873483ce0cd2c9d9ee5edb18f460555c501fd94da7f0",
+    "bytes": 7850
+  },
+  {
+    "path": "raw/3m/mesh.txt",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_3m_Cube5_Centered1cm_GEN2_N1e9_20261116\\mesh.txt",
+    "kind": "original transport output",
+    "sha256": "dcf1d23f53233807e0aa3b8858a338f3c52eecdb322e6bb4a2f4dbc1c27ea98b",
+    "bytes": 14189468
+  },
+  {
+    "path": "raw/3m/out.o",
+    "source": "03_MCNP模型与模拟结果\\正式计算与收敛试算_原gamma-field-results\\Cs137_3m_Cube5_Centered1cm_GEN2_N1e9_20261116\\out.o",
+    "kind": "original transport output",
+    "sha256": "c0131a50d22ae641e921e5695955d61ab3c7cc3420c2d645ba4cb4fc0db7199d",
+    "bytes": 411749
+  },
+  {
+    "path": "data/reference/center_means.csv",
+    "source": "04_后处理数据与分析\\五种真实敏感区_中心体积平均表_20261130\\中心体积平均_原始均值与系数.csv",
+    "kind": "reference postprocessing",
+    "sha256": "698f75a2b49fd001c430c90a39e4595759b06cadc2cbe22404e41ba139ee6e42",
+    "bytes": 4780
+  },
+  {
+    "path": "data/reference/position_scans.csv",
+    "source": "04_后处理数据与分析\\五种真实敏感区_中心体积平均表_20261130\\定位偏差\\数据\\五种敏感区及等效球_水平竖直定位偏差.csv",
+    "kind": "reference postprocessing",
+    "sha256": "57db196135565468649877b742777fea2e37de77fc2b757a56b4ba8d85704a2f",
+    "bytes": 382450
+  },
+  {
+    "path": "data/reference/plane_1m.csv",
+    "source": "04_后处理数据与分析\\均匀野与归一化分布_20261118\\数据\\1m_中心层归一化与均匀野.csv",
+    "kind": "reference postprocessing",
+    "sha256": "fad0435f27ac88331517244473f5add07141f95b2de3ff069c8e6991f6891d5f",
+    "bytes": 606695
+  },
+  {
+    "path": "data/reference/profiles_1m.csv",
+    "source": "04_后处理数据与分析\\均匀野与归一化分布_20261118\\数据\\1m_水平竖直剖面.csv",
+    "kind": "reference postprocessing",
+    "sha256": "8285036e7f42ff4b9d417812288b3e6b89b11db7b1105f77f78b434a39e5aa88",
+    "bytes": 10815
+  },
+  {
+    "path": "data/reference/plane_2m.csv",
+    "source": "04_后处理数据与分析\\均匀野与归一化分布_20261118\\数据\\2m_中心层归一化与均匀野.csv",
+    "kind": "reference postprocessing",
+    "sha256": "dc9b96897834606ee799f0131ee27df90b21dfc2f7061812174f7560cf5771ce",
+    "bytes": 593471
+  },
+  {
+    "path": "data/reference/profiles_2m.csv",
+    "source": "04_后处理数据与分析\\均匀野与归一化分布_20261118\\数据\\2m_水平竖直剖面.csv",
+    "kind": "reference postprocessing",
+    "sha256": "348a186ebfabd385f858f2272a9ccbc2f960fa420dd981fc2ed8390c465df43d",
+    "bytes": 10720
+  },
+  {
+    "path": "data/reference/plane_3m.csv",
+    "source": "04_后处理数据与分析\\均匀野与归一化分布_20261118\\数据\\3m_中心层归一化与均匀野.csv",
+    "kind": "reference postprocessing",
+    "sha256": "234a94a77dcf5e0d6039e570bbb937a81464760df0553bbf636fdb688885775e",
+    "bytes": 578662
+  },
+  {
+    "path": "data/reference/profiles_3m.csv",
+    "source": "04_后处理数据与分析\\均匀野与归一化分布_20261118\\数据\\3m_水平竖直剖面.csv",
+    "kind": "reference postprocessing",
+    "sha256": "d2af595a2b91af8b846fcf3f20d27909d6d7469054056c37f86573e4327ef06a",
+    "bytes": 10663
+  },
+  {
+    "path": "scripts/legacy/draw_site_source.py",
+    "source": "06_代码与脚本\\01_绘图与建模示意\\draw_site_source.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "e57de09b03a840ad86d8d0c7115eedf062f6db60a1f2006bea1e08506e893780",
+    "bytes": 9272
+  },
+  {
+    "path": "scripts/legacy/draw_site_source_english_fontplus3_20261209.py",
+    "source": "06_代码与脚本\\01_绘图与建模示意\\draw_site_source_english_fontplus3_20261209.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "04ee038f6f9acbbf3cba5aabee38a914ef678209d108d0762716185aac005014",
+    "bytes": 2179
+  },
+  {
+    "path": "scripts/legacy/draw_sensitive_poses_20261201.py",
+    "source": "06_代码与脚本\\01_绘图与建模示意\\draw_sensitive_poses_20261201.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "09040c232b50d836a9417263580decd3b5243ad2e0a7a65719699b1a2f4bb63d",
+    "bytes": 4431
+  },
+  {
+    "path": "scripts/legacy/draw_sensitive_poses_with_sphere_20261201.py",
+    "source": "06_代码与脚本\\01_绘图与建模示意\\draw_sensitive_poses_with_sphere_20261201.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "d76478969aea982f9270fba0bcd912d7077a201a99742f40f5f47348071c48f0",
+    "bytes": 2414
+  },
+  {
+    "path": "scripts/legacy/draw_sensitive_poses_english_arial7_20261213.py",
+    "source": "06_代码与脚本\\01_绘图与建模示意\\draw_sensitive_poses_english_arial7_20261213.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "b8b33cba16cf98b6dc13ce21fdcdb55d18976e7aaefac568bb7d99fde9b635f5",
+    "bytes": 2285
+  },
+  {
+    "path": "scripts/legacy/fresh_field_figures_20261118.py",
+    "source": "06_代码与脚本\\02_数据后处理与统计\\fresh_field_figures_20261118.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "6422aa84042cdbd27d8b7f8fb5a1fecce4233527b96aec53c1ca3cd91227f33b",
+    "bytes": 14649
+  },
+  {
+    "path": "scripts/legacy/mixed_sensitive_center_table_20261130.py",
+    "source": "06_代码与脚本\\02_数据后处理与统计\\mixed_sensitive_center_table_20261130.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "fbce65990b03b94f4cbba2d32997a878e002121543f2a5e469d1f3d329d9a0d5",
+    "bytes": 8903
+  },
+  {
+    "path": "scripts/legacy/mixed_sensitive_position_plots_20261130.py",
+    "source": "06_代码与脚本\\02_数据后处理与统计\\mixed_sensitive_position_plots_20261130.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "e6bf2ba001de304d48c4cd324ff5656829e81a05c8f8c172da294799de3668a0",
+    "bytes": 7556
+  },
+  {
+    "path": "scripts/legacy/cube5_deep_volumes.py",
+    "source": "06_代码与脚本\\02_数据后处理与统计\\cube5_deep_volumes.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "77bbb68c41acdfb21067c44d10fec605a00a9a9f9abd6c1ed2ec03aef0512839",
+    "bytes": 14909
+  },
+  {
+    "path": "scripts/legacy/five_sensitive_volumes_20261130.py",
+    "source": "06_代码与脚本\\02_数据后处理与统计\\five_sensitive_volumes_20261130.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "bc202d121befa2c084108e5ff05c94d1027be0410d1a4266fc28e198e7f446f2",
+    "bytes": 23846
+  },
+  {
+    "path": "scripts/legacy/revise_sphere_reference_focus_20261130.py",
+    "source": "06_代码与脚本\\04_论文生成与排版\\revise_sphere_reference_focus_20261130.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "80a225d72141c458916896973370b385bc24a35696130e15bb666e8e1c17dd70",
+    "bytes": 20138
+  },
+  {
+    "path": "scripts/legacy/plot_volume_center_reference_20261201.py",
+    "source": "06_代码与脚本\\04_论文生成与排版\\plot_volume_center_reference_20261201.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "c5a56004ab758df1d8ee6eb1f3efbff92f99097b0956cb9b9a7aee5509d17136",
+    "bytes": 3401
+  },
+  {
+    "path": "scripts/legacy/plot_volume_with_center_20261201.py",
+    "source": "06_代码与脚本\\04_论文生成与排版\\plot_volume_with_center_20261201.py",
+    "kind": "original author script; historical paths retained, not the portable entry",
+    "sha256": "2fe7280880c91ab36da19d587449d076210b1e7f9cbc170b77d4792324d94023",
+    "bytes": 4289
+  }
+]

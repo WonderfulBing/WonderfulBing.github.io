@@ -14,6 +14,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '文章', link: '/posts/' },
+      { text: '我的论文', link: '/categories/papers.html' },
       { text: '关于', link: '/about' }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/WonderfulBing' }],

@@ -1,0 +1,8 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "os": "Windows-11-10.0.26300-SP0",
+  "fonts": "Arial if installed; Matplotlib fallback otherwise",
+  "checked_transport": false
+}

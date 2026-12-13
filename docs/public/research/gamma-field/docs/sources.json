@@ -1,0 +1,49 @@
+{
+  "manuscript": "研究04.docx (user explicitly designated)",
+  "figures": {
+    "1": {
+      "paper_image": "figures/paper/figure1.png",
+      "replot": "scripts/figure1.py",
+      "type": "geometry schematic"
+    },
+    "2": {
+      "paper_image": "figures/paper/figure2.png",
+      "replot": "scripts/figure2.py",
+      "type": "derived from tally 114"
+    },
+    "3": {
+      "paper_image": "figures/paper/figure3.png",
+      "replot": "scripts/figure3.py",
+      "type": "geometry schematic"
+    },
+    "4": {
+      "paper_image": "figures/paper/figure4.png",
+      "replot": "scripts/figure4.py",
+      "type": "derived from tally 114"
+    },
+    "5": {
+      "paper_image": "figures/paper/figure5.png",
+      "replot": "scripts/figure5.py",
+      "type": "derived from tally 114"
+    }
+  },
+  "parameter_source_notes": "See article parameter-source table",
+  "input_provenance": "provenance/copied_files.json",
+  "missing": [
+    "independent covariance between mesh tallies",
+    "verified universal calibration direction for two Hamamatsu modules",
+    "measured confirmation of assumed cavity/shell dimensions"
+  ],
+  "not_redistributed": [
+    "third-party full-text articles",
+    "manufacturer PDF files",
+    "internal facility manuals and calibration certificates",
+    "MCNP executables and nuclear data files"
+  ],
+  "public_confirmation": [
+    "coauthor permission for online manuscript",
+    "facility geometry permission",
+    "unpublished-manuscript rights"
+  ],
+  "conversion": "Main text retained, five OLE equations rebuilt as SVG+TeX, personal footnote and core author metadata removed from downloadable Word"
+}
