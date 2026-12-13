@@ -1,0 +1,20 @@
+Three vacuum boxes: explicit global coordinates
+10 0 -101 imp:p=1
+20 0 -201 imp:p=1
+30 0 -301 imp:p=1
+40 0 -900 101 201 301 imp:p=1
+99 0 900 imp:p=0
+
+101 rpp -1 1 -1 1 -1 1
+201 rpp 2 4 -1 1 -1 1
+301 rpp -4 -2 -1 1 -1 1
+900 so 10
+
+mode p
+sdef par=p pos=0 0 -5 erg=1
+f1:p 900
+f4:p 20 30
+sd4 8 8
+f14:p (20 30)
+sd14 16
+nps 100000

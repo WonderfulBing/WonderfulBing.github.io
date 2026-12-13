@@ -1,0 +1,18 @@
+Vacuum spherical shell: geometry and execution check
+10 0 -101 imp:p=1
+20 0 101 -102 imp:p=1
+30 0 102 -900 imp:p=1
+99 0 900 imp:p=0
+
+101 so 5
+102 so 6
+900 so 8
+
+mode p
+sdef par=p pos=0 0 0 erg=1
+f1:p 102
+fc1 Weighted crossings of outer tally-shell sphere
+f4:p 20
+sd4 381.179908635562
+fc4 Fluence averaged over spherical shell: cm-2 per source
+nps 10000

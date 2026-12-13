@@ -1,0 +1,16 @@
+Vacuum aperture count: mean and uncertainty check
+10 0 -900 -101 imp:p=1
+20 0 -900 101 imp:p=1
+99 0 900 imp:p=0
+
+101 pz 5
+900 rcc 0 0 -1 0 0 7 1
+
+mode p
+sdef par=p pos=0 0 0 erg=1
+f1:p 101
+e1 0.5 1.5 2.0
+tf1 1 1 1 1 1 1 2 1
+fc1 Aperture crossing probability per source photon
+prdmp 0 -5 1
+nps 100000

@@ -1,0 +1,31 @@
+Parallel photon beam: vacuum reference with fixed tally
+10 0 -101 imp:p=1
+20 0 -201 imp:p=1
+30 0 -900 101 201 imp:p=1
+99 0 900 imp:p=0
+
+101 rcc 0 0 0 0 0 1 5
+201 rcc 0 0 10 0 0 1 1
+900 rcc 0 0 -5 0 0 25 10
+
+mode p
+sdef par=p pos=0 0 -2 axs=0 0 1 ext=0 rad=d1
+     erg=1 vec=0 0 1 dir=1
+si1 h 0 1
+sp1 -21 1
+f4:p 20
+sd4 3.141592653589793
+e4 0.001 0.1 0.5 0.9 1.01 2.0
+tf4 1 1 1 1 1 1 7 1
+fc4 Total photon fluence averaged over fixed cell 20
+f14:p 20
+sd14 3.141592653589793
+e14 0.9 1.01 2.0
+tf14 1 1 1 1 1 1 2 1
+fc14 Energy bin 2 is the 0.9 to 1.01 MeV fluence window
+fmesh24:p geom=xyz origin=-2 -2 9
+     imesh=2 iints=8
+     jmesh=2 jints=8
+     kmesh=12 kints=6
+prdmp 0 -5 1
+nps 100000
